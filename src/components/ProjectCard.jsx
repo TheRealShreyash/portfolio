@@ -67,71 +67,73 @@ const ProjectCard = ({
 
       {/* Expanded content */}
       <div
-        className={`overflow-hidden transition-all duration-300 ease-in-out ${
-          open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        className={`grid transition-all duration-300 ease-in-out ${
+          open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
         }`}
       >
-        <div className="px-5 md:px-6 pb-5 md:pb-6 flex flex-col gap-4 border-t border-[#262626] pt-4">
-          {motivation && (
-            <div>
-              <span className="text-[10px] tracking-widest text-[#555] uppercase font-semibold pp-font">
-                motivation
-              </span>
-              <p className="text-[#c0c0c0] text-sm mt-1.5 leading-relaxed">
-                {motivation}
-              </p>
-            </div>
-          )}
-
-          {techStack.length > 0 && (
-            <div>
-              <span className="text-[10px] tracking-widest text-[#555] uppercase font-semibold pp-font">
-                built with
-              </span>
-              <div className="flex flex-wrap gap-2 mt-2">
-                {techStack.map((tech) => (
-                  <span
-                    key={tech}
-                    className="text-xs text-[#d4d4d4] bg-[#2a2a2a] border border-[#3a3a3a] rounded-md px-2.5 py-1 font-mono hover:border-[#555] hover:text-white transition-colors duration-200 cursor-default"
-                  >
-                    {tech}
-                  </span>
-                ))}
+        <div className="overflow-hidden min-h-0">
+          <div className="px-5 md:px-6 pb-5 md:pb-6 flex flex-col gap-4 border-t border-[#262626] pt-4">
+            {motivation && (
+              <div>
+                <span className="text-[10px] tracking-widest text-[#555] uppercase font-semibold pp-font">
+                  motivation
+                </span>
+                <p className="text-[#c0c0c0] text-sm mt-1.5 leading-relaxed">
+                  {motivation}
+                </p>
               </div>
-            </div>
-          )}
+            )}
 
-          <div className="flex items-center gap-3 mt-1 flex-wrap">
-            {liveUrl && (
-              <a
-                href={liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-semibold bg-white text-black px-3 py-1.5 rounded-md hover:bg-gray-200 transition-colors"
-              >
-                live ↗
-              </a>
+            {techStack.length > 0 && (
+              <div>
+                <span className="text-[10px] tracking-widest text-[#555] uppercase font-semibold pp-font">
+                  built with
+                </span>
+                <div className="flex flex-wrap gap-2 mt-2">
+                  {techStack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="text-xs text-[#d4d4d4] bg-[#2a2a2a] border border-[#3a3a3a] rounded-md px-2.5 py-1 font-mono hover:border-[#555] hover:text-white transition-colors duration-200 cursor-default"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
             )}
-            {demoUrl && (
-              <a
-                href={demoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-semibold text-[#c0c0c0] hover:text-white border border-[#3a3a3a] hover:border-[#555] px-3 py-1.5 rounded-md transition-colors"
-              >
-                demo on 𝕏 ↗
-              </a>
-            )}
-            {githubUrl && (
-              <a
-                href={githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-semibold text-[#c0c0c0] hover:text-white border border-[#3a3a3a] hover:border-[#555] px-3 py-1.5 rounded-md transition-colors"
-              >
-                github ↗
-              </a>
-            )}
+
+            <div className="flex items-center gap-3 mt-1 flex-wrap">
+              {liveUrl && (
+                <a
+                  href={liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold bg-white text-black px-3 py-1.5 rounded-md hover:bg-gray-200 transition-colors"
+                >
+                  live ↗
+                </a>
+              )}
+              {demoUrl && (
+                <a
+                  href={demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold text-[#c0c0c0] hover:text-white border border-[#3a3a3a] hover:border-[#555] px-3 py-1.5 rounded-md transition-colors"
+                >
+                  demo on 𝕏 ↗
+                </a>
+              )}
+              {githubUrl && (
+                <a
+                  href={githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold text-[#c0c0c0] hover:text-white border border-[#3a3a3a] hover:border-[#555] px-3 py-1.5 rounded-md transition-colors"
+                >
+                  github ↗
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </div>
