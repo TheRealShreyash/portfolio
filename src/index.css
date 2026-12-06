@@ -75,3 +75,16 @@
   animation: fade-in-up 0.6s ease-out both;
   will-change: transform, opacity, filter;
 }
+
+.specular-ring {
+  padding: var(--spec-thickness, 1.2px);
+  border-radius: var(--spec-radius, 6px);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}

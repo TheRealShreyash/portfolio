@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Shuffle from "./util/ShuffleText";
+import SpecularFrame from "./util/SpecularFrame";
 
 const shuffleStyle = { fontFamily: "inherit" };
 
@@ -10,17 +11,34 @@ const LeftCard = ({ className }) => {
     <div
       className={`flex flex-col items-center md:items-start md:sticky md:top-11 ${className}`}
     >
-      <div className="relative w-48 md:w-64 group">
-        <img
-          src="/favicon.webp"
-          alt="Favicon"
-          fetchPriority="high"
-          className={`rounded-md w-48 md:w-64 transition duration-300 ease-in-out group-hover:cursor-crosshair hover:drop-shadow-[0_0_20px_rgba(255,255,255,0.15)]`}
-        />
+      <div className="relative w-48 md:w-64 aspect-square">
+        <SpecularFrame
+          className="w-full h-full cursor-crosshair"
+          radius={6}
+          tint="#ffffff"
+          tintOpacity={0.04}
+          lineColor="#ffffff"
+          baseColor="#525252"
+          intensity={1}
+          idleIntensity={0.35}
+          shineSize={10}
+          shineFade={34}
+          thickness={1.2}
+          glow={1}
+          followMouse
+          proximity={250}
+        >
+          <img
+            src="/favicon.webp"
+            alt="Favicon"
+            fetchPriority="high"
+            className="w-full h-full object-cover"
+          />
+        </SpecularFrame>
 
         {/* status dot — bottom right corner */}
         <div
-          className="absolute -bottom-1.5 -right-1.5 group/dot cursor-default"
+          className="absolute -bottom-1.5 -right-1.5 z-30 group/dot cursor-default"
           onMouseEnter={() => setShowStatus(true)}
           onMouseLeave={() => setShowStatus(false)}
           onTouchStart={() => setShowStatus(true)}
