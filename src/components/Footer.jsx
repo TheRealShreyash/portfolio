@@ -7,7 +7,7 @@ const Footer = ({ className }) => {
     >
       <p className="text-[#666] text-xs tracking-wide">
         © {year} · made with <span className="text-pink-400">❤</span> by
-        Shreyash
+        Shreyash Koshta
       </p>
     </footer>
   );
