@@ -1,8 +1,56 @@
 import { useState } from "react";
 import Shuffle from "./util/ShuffleText";
 import SpecularFrame from "./util/SpecularFrame";
+import Dock from "./util/Dock";
 
 const shuffleStyle = { fontFamily: "inherit" };
+
+const socialItems = [
+  {
+    label: "GitHub",
+    href: "https://github.com/therealshreyash",
+    icon: (
+      <img
+        src="/GitHub_Invertocat_White.svg"
+        className="w-6 h-6 object-contain rounded-md"
+        alt="GitHub"
+      />
+    ),
+  },
+  {
+    label: "X",
+    href: "https://x.com/_wedan",
+    icon: (
+      <img
+        src="/logo-white.webp"
+        className="w-6 h-6 object-contain rounded-md"
+        alt="X"
+      />
+    ),
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/shreyash-koshta-784b7a381/",
+    icon: (
+      <img
+        src="/InBug-White.webp"
+        className="w-6 h-6 object-contain rounded-md"
+        alt="LinkedIn"
+      />
+    ),
+  },
+  {
+    label: "LeetCode",
+    href: "https://leetcode.com/u/2PQT9RQGGy/",
+    icon: (
+      <img
+        src="/leetcode.svg"
+        className="w-6 h-6 object-contain rounded-md"
+        alt="LeetCode"
+      />
+    ),
+  },
+];
 
 const LeftCard = ({ className }) => {
   const [showStatus, setShowStatus] = useState(false);
@@ -89,51 +137,17 @@ const LeftCard = ({ className }) => {
           web
         </span>
       </p>
-      <div className="socials flex items-center mt-8 gap-5 justify-center md:justify-start">
-        <a
-          href="https://github.com/therealshreyash"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="/GitHub_Invertocat_White.svg"
-            className="w-6 cursor-default rounded-md hover:scale-110 hover:drop-shadow-[0_0_8px_rgba(168,85,247,0.8)] transition duration-300"
-            alt="Github"
-          />
-        </a>
-        <a
-          href="https://x.com/_wedan"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="/logo-white.webp"
-            className="w-6 cursor-default rounded-md hover:scale-110 hover:drop-shadow-[0_0_8px_rgba(168,85,247,0.8)] transition duration-300"
-            alt="X"
-          />
-        </a>
-        <a
-          href="https://www.linkedin.com/in/shreyash-koshta-784b7a381/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="/InBug-White.webp"
-            className="w-6 cursor-default rounded-md hover:scale-110 hover:drop-shadow-[0_0_8px_rgba(168,85,247,0.8)] transition duration-300"
-            alt="LinkedIn"
-          />
-        </a>
-        <a
-          href="https://leetcode.com/u/2PQT9RQGGy/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="/leetcode.svg"
-            className="w-6 cursor-default rounded-md hover:scale-110 hover:drop-shadow-[0_0_8px_rgba(168,85,247,0.8)] transition duration-300"
-            alt="LinkedIn"
-          />
-        </a>
+      <div className="socials flex items-center mt-8 justify-center md:justify-start">
+        <Dock
+          items={socialItems}
+          baseItemSize={24}
+          magnification={30}
+          distance={98}
+          gap={20}
+          bounce
+          tiles={false}
+          showLabels
+        />
       </div>
     </div>
   );
