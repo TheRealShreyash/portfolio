@@ -75,6 +75,7 @@ const RightCard = ({ className }) => {
       ],
       githubUrl: "https://github.com/TheRealShreyash/pulse",
       liveUrl: "https://pulse.shreyxsh.me",
+      demoUrl: "https://x.com/_wedan/status/2130521469629391032"
     },
     {
       title: "Iris",
@@ -98,7 +99,7 @@ const RightCard = ({ className }) => {
         "redis",
         "socket.io",
       ],
-      githubUrl: "https://github.com/TheRealShreyash/auth-service",
+      githubUrl: "https://github.com/TheRealShreyash/checkboxes",
       liveUrl: "https://checkboxes.shreyxsh.me",
       demoUrl: "https://x.com/_wedan/status/2050901448851145113",
     },
@@ -110,7 +111,6 @@ const RightCard = ({ className }) => {
         "I kept copy-pasting auth boilerplate across projects and wanted a single service I could point any app at. Built it to understand JWTs and session management deeply rather than just using a library.",
       techStack: ["bun", "express", "typescript", "postgres", "drizzle"],
       githubUrl: "https://github.com/TheRealShreyash/auth-service",
-      liveUrl: "",
     },
     {
       imageUrl: "/huehaven.webp",
